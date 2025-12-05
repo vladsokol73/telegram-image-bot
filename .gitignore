@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+*.log
+logs/
+.env
+
+# Keep these files (важные конфиги/артефакты, которые всё ещё нужны в репо)
+!src/image_bot/static/*
+!requirements.txt
+!setup.py
+!alembic.ini
+!migrations/*
